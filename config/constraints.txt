@@ -4,7 +4,7 @@ acquisition==6.4
 alabaster==1.0.0
 annotated-types==0.8.0
 anyio==4.16.0
-argcomplete==3.8.0
+argcomplete==3.9.1
 argh==0.31.3
 asttokens==3.0.2
 async-generator==1.10
@@ -97,7 +97,7 @@ fancycompleter==0.11.1
 feedparser==6.0.14
 feedparser-sgmllib==2.1.0
 file-read-backwards==3.2.0
-filelock==4.4.2
+filelock==4.5.0
 five-customerize==4.1
 five-intid==3.1.0
 five-localsitemanager==5.1
@@ -118,12 +118,12 @@ horse-with-no-namespace==20260202.0
 httpcore==1.0.9
 httplib2==0.32.1
 httpx==0.29.0
-huey==3.5.4
+huey==3.5.5
 i18ndude==6.3.0
 icalendar==7.3.3
 icecream==2.3.0
 id==1.6.1
-idna==3.21
+idna==3.22
 imagesize==2.0.1
 importlib-metadata==10.2.0
 importlib-resources==7.1.0
@@ -418,8 +418,8 @@ roman-numerals==4.1.0
 rpds-py==2026.9.1
 secretstorage==3.5.0
 seedir==0.5.1
-selenium==4.54.0
-sentry-sdk==3.0.2
+selenium==4.55.0
+sentry-sdk==3.1.0
 setuptools==84.2.1
 sgmllib3k==1.0.0
 sh==2.4.0
@@ -466,7 +466,7 @@ tzdata==2026.6
 unidecode==1.4.0
 urllib3==2.8.0
 urllib3-secure-extra==0.1.0
-uv==0.13.13
+uv==0.13.14
 wadllib==2.1.0
 waitress==3.0.2
 watchdog==7.1.1
