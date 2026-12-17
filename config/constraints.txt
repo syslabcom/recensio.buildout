@@ -62,7 +62,7 @@ collective-relationhelpers==1.6
 collective-revisionmanager==1.2.3
 collective-sentry==3.0.1
 collective-solr==10.1.1
-collective-taxonomy==4.1.1
+collective-taxonomy==4.2.0
 collective-vdexvocabulary==0.3
 collective-workspace==5.0.0
 collective-z3cform-datagridfield==4.0.3
@@ -150,7 +150,7 @@ lxml-html-clean==0.4.7
 mako==1.4.3
 manuel==1.13.0
 markdown==3.11.4
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 markupsafe==3.0.4
 mdurl==0.1.2
 mdx-linkify==2.1
@@ -413,7 +413,7 @@ robotframework-selenium2screenshots==0.8.1
 robotframework-seleniumlibrary==6.9.0
 robotframework-seleniumtestability==2.1.0
 robotsuite==3.0.1
-roman==5.2
+roman==5.3.post0
 roman-numerals==4.1.0
 rpds-py==2026.9.1
 secretstorage==3.5.0
@@ -444,7 +444,7 @@ stdlib-list==0.12.0
 superlance==2.0.0
 supervisor==4.3.0
 tarjan==0.2.4
-tempstorage==6.0
+tempstorage==6.1
 tinycss2==1.5.1
 tinyhtml5==2.1.0
 toml==0.10.2
@@ -456,7 +456,7 @@ trio==0.35.0
 trio-websocket==0.12.2
 trove-classifiers==2026.9.21.13
 twine==7.0.0
-types-pyyaml==6.0.12.20261215
+types-pyyaml==6.0.12.20261216
 types-requests==2.33.0.20261030
 types-setuptools==84.2.0.20261204
 types-toml==0.10.8.20260518
@@ -466,7 +466,7 @@ tzdata==2026.6
 unidecode==1.4.0
 urllib3==2.8.1
 urllib3-secure-extra==0.1.0
-uv==0.13.16
+uv==0.13.17
 wadllib==2.1.0
 waitress==3.0.2
 watchdog==7.1.1
@@ -516,16 +516,16 @@ zest-releaser==9.10.0
 zestreleaser-towncrier==2.0.1
 zexceptions==6.0
 zipp==4.1.2
-zodb==6.4
+zodb==6.5
 zodb3==3.11.0
 zodbpickle==4.6
 zodbupdate==3.0
 zodbverify==1.2.1
 zope==6.4
 zope-annotation==6.1
-zope-app-appsetup==6.0
+zope-app-appsetup==6.1
 zope-app-locales==6.1
-zope-app-publication==6.0
+zope-app-publication==6.1
 zope-authentication==6.1
 zope-browser==4.1
 zope-browsermenu==6.1
@@ -533,7 +533,7 @@ zope-browserpage==6.1
 zope-browserresource==6.1
 zope-cachedescriptors==6.1
 zope-component==7.1
-zope-componentvocabulary==4.0
+zope-componentvocabulary==4.1
 zope-configuration==7.1
 zope-container==7.4
 zope-contentprovider==7.1
@@ -564,7 +564,7 @@ zope-proxy==7.4
 zope-ptresource==6.1
 zope-publisher==8.1
 zope-pytestlayer==9.2
-zope-ramcache==4.0
+zope-ramcache==4.1
 zope-schema==8.2
 zope-security==8.5
 zope-sendmail==7.3
@@ -573,9 +573,9 @@ zope-session==6.0
 zope-site==6.0
 zope-size==6.1
 zope-sqlalchemy==4.2
-zope-structuredtext==6.0
-zope-tal==6.0
-zope-tales==7.0
+zope-structuredtext==6.1
+zope-tal==6.1
+zope-tales==7.1
 zope-testbrowser==8.1
 zope-testing==6.2
 zope-testrunner==8.4
