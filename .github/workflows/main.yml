@@ -12,7 +12,7 @@ jobs:
     strategy:
       matrix:
         config:
-          - ["Py3.11-Plone6", "3.11"]
+          - ["Py3.13-Plone6", "3.13"]
     runs-on: ubuntu-latest
     name: ${{ matrix.config[0] }}
     steps:
